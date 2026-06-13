@@ -9,6 +9,7 @@ class Sensor:
         self.sensor.serial.parity   = serial.PARITY_NONE #type:ignore
         self.sensor.serial.stopbits = 1 #type:ignore
         self.sensor.serial.timeout  = 1 #type:ignore
+        self.sensor.debug = True
         self.sensor.mode = minimalmodbus.MODE_RTU
 
     def __read_register_value(self, register_value: int) -> int | float:
